@@ -89,7 +89,7 @@
     "typescript-eslint-language-service": "^5.0.5",
     "typescript-language-server": "^4.3.4",
     "unified-language-server": "^4.0.1",
-    "vite": "^5.4.15",
+    "vite": "^6.4.6",
     "vite-plugin-checker": "^0.6.4",
     "vite-plugin-dts": "^3.9.1",
     "vite-plugin-favicons-inject": "^2.2.0",
